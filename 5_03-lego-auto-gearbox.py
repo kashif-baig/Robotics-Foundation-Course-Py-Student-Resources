@@ -25,7 +25,7 @@ from RoboTx.Api import RobotIO, Input
 from RoboTx import *
 
 # If connecting directly to an Arduino using USB, you can find the serial port using the Arduino IDE.
-serial_port = "COM13"
+serial_port = "COM3"
 
 state_neutral = 0
 state_constant = 1
@@ -87,9 +87,9 @@ try:
     state = state_neutral
 
     # Values obtained by trial and error when motor not under load.
-    up_shift_rpm_threshold = 400
-    up_shift_start_speed = 23
-    down_shift_rpm_threshold = 370
+    up_shift_rpm_threshold = 340
+    up_shift_start_speed = 22
+    down_shift_rpm_threshold = 300
     down_shift_start_speed = 45
 
     last_gear_shift_time = dt.datetime.now()
