@@ -21,7 +21,7 @@ python -m venv $venv_path
 $activate_script = Join-Path -Path $venv_path -ChildPath "Scripts\Activate.ps1"
 if (Test-Path -Path $activate_script) {
     & $activate_script
-    python.exe -m pip install --upgrade pip
+    python -m pip install --upgrade pip
     pip install pythonnet
     Write-Host "`nPython virtual environment created and pythonnet installed."
 } else {
